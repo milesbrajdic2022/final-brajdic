@@ -101,17 +101,14 @@ a:focus {
   text-decoration: underline;
   background-color: rgba(5, 120, 189, 0.08);
 }
-
 .site-nav a.active {
   background-color: #0578bd;
   color: #ffffff;
   text-decoration: none;
 }
-
 /* ===========================
    Footer
    =========================== */
-
 .site-footer {
   padding: 1.5rem 5vw;
   border-top: 1px solid rgba(0, 0, 0, 0.06);
@@ -119,7 +116,6 @@ a:focus {
   background-color: #ffffff;
   color: #244232;
 }
-
 .site-footer p + p {
   margin-top: 0.25rem;
 }
@@ -154,22 +150,14 @@ a:focus {
   align-items: center;
   padding: 2.5rem 5vw 2rem;
   gap: 2rem;
-  background: linear-gradient(
-    135deg,
-    #f0dec7 0%,
-    #ffffff 40%,
-    #cfe9f7 100%
-  ); /* subtle blue/beige gradient */
+  background: white
 }
-
 .hero-text {
   flex: 1 1 260px;
 }
-
 .hero-image {
   flex: 1 1 260px;
 }
-
 .hero h1 {
   font-size: clamp(2.2rem, 4vw, 3rem);
   margin-bottom: 0.75rem;
