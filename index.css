@@ -1,6 +1,4 @@
-/* ===========================
-   Global Styles (All Pages)
-   =========================== */
+/* Global Styles */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -13,36 +11,34 @@ body {
   background-color: #f0dec7; /* soft beige base */
   color: #222222;
 }
-/* Make content not stretch edge-to-edge on huge screens */
+/* Make content not stretch on huge screens */
 main {
   max-width: 1100px;
   margin: 0 auto;
   background-color: #fffaf3;
 }
-/* Images */
+/* images */
 img {
   max-width: 100%;
   height: auto;
   display: block;
 }
-/* Generic headings */
+/* Generic heads */
 h1,
 h2,
 h3 {
   color: #0578bd; /* blue headings */
 }
-/* Links (site-wide) */
+/* Links (site wide) */
 a {
   color: #0578bd;
-  text-decoration: underline; /* not color-only */
+  text-decoration: underline; /* not color only */
 }
 a:hover,
 a:focus {
   text-decoration: underline;
 }
-/* ===========================
-   Header & Navigation
-   =========================== */
+/* Header & Navigation */
 .site-header {
   display: flex;
   justify-content: space-between;
@@ -92,9 +88,7 @@ a:focus {
   color: #ffffff;
   text-decoration: none;
 }
-/* ===========================
-   Footer
-   =========================== */
+/* Footer */
 .site-footer {
   padding: 1.5rem 5vw;
   border-top: 1px solid rgba(0, 0, 0, 0.06);
@@ -105,10 +99,7 @@ a:focus {
 .site-footer p + p {
   margin-top: 0.25rem;
 }
-/* ===========================
-   Shared Page Elements
-   =========================== */
-
+/* Shared Page Elements */
 .page-intro {
   padding: 2.5rem 5vw 1.5rem;
 }
@@ -120,9 +111,7 @@ a:focus {
   max-width: 40rem;
   color: #444444;
 }
-/* ===========================
-   Home Page (index.html)
-   =========================== */
+/* Home PagE */
 /* Hero section */
 .hero {
   display: flex;
@@ -130,13 +119,20 @@ a:focus {
   align-items: center;
   padding: 2.5rem 5vw 2rem;
   gap: 2rem;
-  background: white
+  background: white;
 }
 .hero-text {
   flex: 1 1 260px;
 }
 .hero-image {
   flex: 1 1 260px;
+  display: flex;
+  justify-content: center;
+}
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #000;
 }
 .hero h1 {
   font-size: clamp(2.2rem, 4vw, 3rem);
@@ -158,7 +154,6 @@ a:focus {
   font-weight: 600;
   background-color: #d67826; /* orange button */
   color: #ffffff;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 .btn:hover,
 .btn:focus {
@@ -183,7 +178,6 @@ a:focus {
   border-radius: 1rem;
   padding: 1.25rem 1.5rem;
   border: 1px solid rgba(0, 0, 0, 0.04);
-  box-shadow: 0 2px 7px rgba(0, 0, 0, 0.06);
 }
 .highlights-grid article h3 {
   margin-bottom: 0.35rem;
@@ -192,9 +186,7 @@ a:focus {
 .highlights-grid article p {
   color: #444444;
 }
-/* ===========================
-   Our Story Page (about.html)
-   =========================== */
+/* Our Story Page (about.html) */
 .two-column {
   display: flex;
   flex-wrap: wrap;
@@ -216,7 +208,6 @@ a:focus {
   border-radius: 1rem;
   padding: 0.5rem;
   border: 1px solid rgba(0, 0, 0, 0.04);
-  box-shadow: 0 2px 7px rgba(0, 0, 0, 0.06);
 }
 .story-image figcaption {
   font-size: 0.9rem;
@@ -231,9 +222,7 @@ a:focus {
   font-style: italic;
   color: #244232;
 }
-/* ===========================
-   Collection Page (collection.html)
-   =========================== */
+/* ccollection Page (colllection.html) */
 .collection-grid {
   padding: 1.5rem 5vw 3rem;
   display: grid;
@@ -245,7 +234,6 @@ a:focus {
   border-radius: 1.25rem;
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.06);
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
   transition: transform 0.15s ease-out, box-shadow 0.15s ease-out;
 }
 .collection-card img {
@@ -267,7 +255,6 @@ a:focus {
 .collection-card:hover,
 .collection-card:focus-within {
   transform: translateY(-3px);
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
 }
 /* 2 columns on larger screens */
 @media (min-width: 800px) {
@@ -275,9 +262,7 @@ a:focus {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-/* ===========================
-   Credits Page (credits.html)
-   =========================== */
+/* Credits Page (credits.html)*/
 .credits-section {
   padding: 1.5rem 5vw;
 }
@@ -300,9 +285,7 @@ a:focus {
   margin-bottom: 0.75rem;
   color: #3f3f3f;
 }
-/* ===========================
-   Responsive Tweaks (All Pages)
-   =========================== */
+/*responsive Tweaks*/
 @media (max-width: 900px) {
   main {
     margin: 0;
