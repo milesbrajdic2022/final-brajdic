@@ -132,12 +132,12 @@ a:focus {
 .hero-image img {
   max-width: 100%;
   height: auto;
-  border: 1px solid #000;
+  border: 1px solid rgba(0, 0, 0, 0.04);
 }
 .hero h1 {
   font-size: clamp(2.2rem, 4vw, 3rem);
   margin-bottom: 0.75rem;
-  color: #337354; /* green main headline */
+  color: #337354;
 }
 .tagline {
   max-width: 32rem;
